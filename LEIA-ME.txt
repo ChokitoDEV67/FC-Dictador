@@ -1,0 +1,5 @@
+FC DICTADOR 7.0 PWA
+Publique todos os arquivos juntos em uma hospedagem HTTPS, por exemplo GitHub Pages. O index.html deve estar na raiz publicada. Abra o endereço no Chrome Android e use Instalar aplicativo ou o menu do navegador.
+Antes de migrar do HTML antigo, exporte o backup e importe no site novo. O armazenamento local é separado por origem.
+Para atualizar: substitua os arquivos na mesma hospedagem, altere CACHE em sw.js para uma versão nova e mantenha a chave de salvamento dictador26. O jogador pode usar Verificar atualização e Aplicar atualização. Não apague os dados do site.
+Sem contas na nuvem. Não compartilhe fotos de terceiros publicamente sem autorização.
